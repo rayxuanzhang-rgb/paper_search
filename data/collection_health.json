@@ -1,36 +1,40 @@
 {
-  "at": "2026-12-02T17:33:08.786955+00:00",
-  "ok": true,
+  "at": "2026-12-03T21:35:44.711802+00:00",
+  "ok": false,
   "sources": {
     "robotics_all": {
-      "status": "ok",
-      "count": 546,
-      "since": "2026-11-28T00:00:00+00:00"
+      "status": "error",
+      "error_type": "HTTPStatusError",
+      "since": "2026-11-29T00:00:00+00:00",
+      "http_status": 429
     },
     "human_data": {
-      "status": "ok",
-      "count": 63,
-      "since": "2026-11-28T00:00:00+00:00"
+      "status": "error",
+      "error_type": "ReadTimeout",
+      "since": "2026-11-29T00:00:00+00:00"
     },
     "adaptation": {
-      "status": "ok",
-      "count": 73,
-      "since": "2026-11-28T00:00:00+00:00"
+      "status": "error",
+      "error_type": "HTTPStatusError",
+      "since": "2026-11-29T00:00:00+00:00",
+      "http_status": 429
     },
     "world_action_models": {
       "status": "ok",
-      "count": 140,
-      "since": "2026-11-28T00:00:00+00:00"
+      "count": 175,
+      "since": "2026-11-29T00:00:00+00:00"
     },
     "deployment": {
-      "status": "ok",
-      "count": 84,
-      "since": "2026-11-28T00:00:00+00:00"
+      "status": "error",
+      "error_type": "HTTPStatusError",
+      "since": "2026-11-29T00:00:00+00:00",
+      "http_status": 429
     },
     "resources": {
-      "status": "ok",
-      "count": 182,
-      "since": "2026-11-28T00:00:00+00:00"
+      "status": "error",
+      "error_type": "HTTPStatusError",
+      "since": "2026-11-29T00:00:00+00:00",
+      "http_status": 429
     }
   },
   "backfill": {
@@ -91,11 +95,12 @@
   },
   "historical_complete": true,
   "announcements": {
-    "status": "ok",
+    "status": "error",
     "scope": "arxiv cs.RO recent announcement list",
-    "reference_count": 821,
-    "missing_before": 4,
-    "recovered": 4,
-    "remaining": 0
+    "reference_count": 822,
+    "missing_before": 82,
+    "error_type": "HTTPStatusError",
+    "recovered": 0,
+    "remaining": 82
   }
 }
