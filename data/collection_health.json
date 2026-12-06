@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-05T03:40:29.607796+00:00",
+  "at": "2026-12-06T03:18:35.523794+00:00",
   "ok": true,
   "sources": {
     "robotics_all": {
       "status": "ok",
-      "count": 512,
-      "since": "2026-12-01T00:00:00+00:00"
+      "count": 319,
+      "since": "2026-12-02T00:00:00+00:00"
     },
     "human_data": {
       "status": "ok",
-      "count": 51,
-      "since": "2026-12-01T00:00:00+00:00"
+      "count": 31,
+      "since": "2026-12-02T00:00:00+00:00"
     },
     "adaptation": {
       "status": "ok",
-      "count": 64,
-      "since": "2026-12-01T00:00:00+00:00"
+      "count": 38,
+      "since": "2026-12-02T00:00:00+00:00"
     },
     "world_action_models": {
       "status": "ok",
-      "count": 156,
-      "since": "2026-12-01T00:00:00+00:00"
+      "count": 104,
+      "since": "2026-12-02T00:00:00+00:00"
     },
     "deployment": {
       "status": "ok",
-      "count": 91,
-      "since": "2026-12-01T00:00:00+00:00"
+      "count": 53,
+      "since": "2026-12-02T00:00:00+00:00"
     },
     "resources": {
       "status": "ok",
-      "count": 155,
-      "since": "2026-12-01T00:00:00+00:00"
+      "count": 94,
+      "since": "2026-12-02T00:00:00+00:00"
     }
   },
   "backfill": {
