@@ -1,36 +1,36 @@
 {
-  "at": "2026-12-24T02:44:00.885173+00:00",
+  "at": "2026-12-25T02:38:29.868187+00:00",
   "ok": true,
   "sources": {
     "robotics_all": {
       "status": "ok",
-      "count": 402,
-      "since": "2026-12-20T00:00:00+00:00"
+      "count": 481,
+      "since": "2026-12-21T00:00:00+00:00"
     },
     "human_data": {
       "status": "ok",
-      "count": 42,
-      "since": "2026-12-20T00:00:00+00:00"
+      "count": 46,
+      "since": "2026-12-21T00:00:00+00:00"
     },
     "adaptation": {
       "status": "ok",
-      "count": 50,
-      "since": "2026-12-20T00:00:00+00:00"
+      "count": 63,
+      "since": "2026-12-21T00:00:00+00:00"
     },
     "world_action_models": {
       "status": "ok",
-      "count": 94,
-      "since": "2026-12-20T00:00:00+00:00"
+      "count": 112,
+      "since": "2026-12-21T00:00:00+00:00"
     },
     "deployment": {
       "status": "ok",
-      "count": 85,
-      "since": "2026-12-20T00:00:00+00:00"
+      "count": 98,
+      "since": "2026-12-21T00:00:00+00:00"
     },
     "resources": {
       "status": "ok",
-      "count": 140,
-      "since": "2026-12-20T00:00:00+00:00"
+      "count": 156,
+      "since": "2026-12-21T00:00:00+00:00"
     }
   },
   "backfill": {
@@ -93,9 +93,9 @@
   "announcements": {
     "status": "ok",
     "scope": "arxiv cs.RO recent announcement list",
-    "reference_count": 605,
-    "missing_before": 1,
-    "recovered": 1,
+    "reference_count": 601,
+    "missing_before": 0,
+    "recovered": 0,
     "remaining": 0
   }
 }
